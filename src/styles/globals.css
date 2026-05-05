@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --fg: 15 23 42;
+  --muted: 15 23 42; /* match fg (black-ish) */
+  --card: 255 255 255; /* pure white cards */
+  --border: 203 213 225; /* slate-300 */
+  --accent: 249 115 22; /* orange-500 */
+}
+
+/* Force light theme (always white background) */
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: rgb(var(--bg));
+  color: rgb(var(--fg));
+}
+
+* {
+  border-color: rgb(var(--border));
+}
+

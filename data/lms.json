@@ -1,0 +1,68 @@
+{
+  "courses": [
+    {
+      "id": "next-foundations",
+      "title": "Next.js Foundations",
+      "description": "Routing, layouts, server components, metadata.",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "routing",
+          "title": "Routing + Layouts",
+          "content": "تعرف على App Router: folders + page/layout/loading/error."
+        },
+        {
+          "id": "data-fetching",
+          "title": "Server Components + Data Fetching",
+          "content": "جلب البيانات داخل Server Component عبر async/await."
+        },
+        {
+          "id": "metadata",
+          "title": "SEO + Metadata",
+          "content": "استخدم metadata و generateMetadata لتحسين SEO."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "question": "أي ملف يحدد الـ Layout العام في App Router؟",
+          "options": ["page.tsx", "layout.tsx", "route.ts", "loading.tsx"],
+          "correctIndex": 1
+        },
+        {
+          "id": "q2",
+          "question": "Server Components تعمل افتراضيًا على:",
+          "options": ["Client", "Server", "Edge فقط", "Service Worker"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "next-actions",
+      "title": "Server Actions عمليًا",
+      "description": "Forms, pending states, revalidate patterns.",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "actions-form",
+          "title": "Form + Server Action",
+          "content": "اربط form بـ Server Action وتحقق من المدخلات."
+        },
+        {
+          "id": "pending",
+          "title": "Pending UX",
+          "content": "استخدم useFormStatus لزر submit و feedback واضح."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "question": "Server Actions تُستدعى غالبًا من:",
+          "options": ["fetch من client فقط", "form action", "localStorage", "Service Worker"],
+          "correctIndex": 1
+        }
+      ]
+    }
+  ]
+}
+
